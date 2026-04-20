@@ -1,15 +1,10 @@
 {
-	"compatibility_date": "2026-04-17",
-	"compatibility_flags": [
-		"global_fetch_strictly_public"
-	],
-	"name": "personal",
-	"main": "@astrojs/cloudflare/entrypoints/server",
-	"assets": {
-		"directory": "./dist",
-		"binding": "ASSETS"
-	},
-	"observability": {
+  "name": "personal",
+  "compatibility_date": "2026-04-19",
+  "assets": {
+    "directory": "site"
+  },
+  "observability": {
 		"enabled": true
 	}
 }
